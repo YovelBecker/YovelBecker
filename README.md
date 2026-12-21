@@ -15,10 +15,10 @@
 
 | Role | Where | When |
 | --- | --- | --- |
-| **R&D Team Lead · Full-stack Developer**<br><sub>Leading teams and products to production.</sub> | morning by Green Invoice | 2022 – now |
-| **Tech Lead · Project Manager**<br><sub>Real-time data processing and visualisation; video streaming architecture.</sub> | Misterbit | 2021 – 2022 |
-| **Full-stack Developer · Project Manager**<br><sub>Full products from IoT SaaS to reporting; led teams of 2–3 developers.</sub> | Misterbit | 2020 – 2021 |
-| **Coding Instructor**<br><sub>Taught full-stack development after graduating the course.</sub> | Coding Academy | 2019 – 2020 |
+| **R&D Team Lead · Full-stack Developer**<br><sub>Leading teams and products to production.</sub> | morning by Green Invoice | 2022 – now |
+| **Tech Lead · Project Manager**<br><sub>Real-time data processing and visualisation; video streaming architecture.</sub> | Misterbit | 2021 – 2022 |
+| **Full-stack Developer · Project Manager**<br><sub>Full products from IoT SaaS to reporting; led teams of 2–3 developers.</sub> | Misterbit | 2020 – 2021 |
+| **Coding Instructor**<br><sub>Taught full-stack development after graduating the course.</sub> | Coding Academy | 2019 – 2020 |
 
 ## How I build with AI
 
@@ -37,11 +37,11 @@ A C++/JUCE plugin that reads a Neural DSP Quad Cortex over USB and writes its sc
 
 ## Stack
 
-**AI toolkit:** `Claude Code` `AI agents` `MCP servers` `Multi-agent pipelines` `Figma + AI` `GitHub Actions`
+**AI toolkit:** `Claude Code` `AI agents` `MCP servers` `Multi-agent pipelines` `Figma + AI` `GitHub Actions`
 
 **Product engineering:** `TypeScript` `Node.js` `Vue` `React` `MongoDB` `MySQL` `AWS` `Docker` `CI/CD`
 
-**Audio and devices:** `C++ · JUCE` `VST3 · AU` `USB-HID · MIDI` `Python` `Swift` `Behringer X AIR`
+**Audio and devices:** `C++ · JUCE` `VST3 · AU` `USB-HID · MIDI` `Python` `Swift` `Behringer X AIR`
 
 ## Latest
 
