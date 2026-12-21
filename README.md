@@ -9,7 +9,7 @@
 - **AI:** Agentic coding, automated testing and AI-assisted design and building.
 
 **Audio engineering and production**<br>
-<sub>Guitars and production for Intercollision</sub>
+**Guitars and production for Intercollision**
 
 ## Experience
 
