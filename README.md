@@ -13,12 +13,12 @@
 
 ## Experience
 
-| Role | Where | When |
-| --- | --- | --- |
-| **R&D Team Lead · Full-stack Developer**<br><sub>Leading teams and products to production.</sub> | morning by Green Invoice | 2022 – now |
-| **Tech Lead · Project Manager**<br><sub>Real-time data processing and visualisation; video streaming architecture.</sub> | Misterbit | 2021 – 2022 |
-| **Full-stack Developer · Project Manager**<br><sub>Full products from IoT SaaS to reporting; led teams of 2–3 developers.</sub> | Misterbit | 2020 – 2021 |
-| **Coding Instructor**<br><sub>Taught full-stack development after graduating the course.</sub> | Coding Academy | 2019 – 2020 |
+| Role | Where |
+| --- | --- |
+| **R&D Team Lead · Full-stack Developer**<br><sub>Leading teams and products to production.</sub> | morning by Green Invoice<br><sub>2022 – now</sub> |
+| **Tech Lead · Project Manager**<br><sub>Real-time data processing and visualisation; video streaming architecture.</sub> | Misterbit<br><sub>2021 – 2022</sub> |
+| **Full-stack Developer · Project Manager**<br><sub>Full products from IoT SaaS to reporting; led teams of 2–3 developers.</sub> | Misterbit<br><sub>2020 – 2021</sub> |
+| **Coding Instructor**<br><sub>Taught full-stack development after graduating the course.</sub> | Coding Academy<br><sub>2019 – 2020</sub> |
 
 ## How I build with AI
 
